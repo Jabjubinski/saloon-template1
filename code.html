@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumière Clinic - Luxury Aesthetic Medicine</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Fonts: Manrope (Sans) and Playfair Display (Serif for luxury feel) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8", 
+                        "background-dark": "#101622",
+                        "champagne": "#E8E2D2", 
+                        "charcoal": "#333333",
+                        "ivory": "#FDFCF8",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Utility for aspect ratios if needed */
+        .aspect-portrait { aspect-ratio: 3/4; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-champagne/30 dark:border-slate-800 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+<span class="font-serif text-2xl font-bold tracking-tight text-slate-900 dark:text-white">LUMIÈRE</span>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#treatments">Treatments</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#approach">Our Approach</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#specialists">Specialists</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#journal">Journal</a>
+</div>
+<!-- CTA -->
+<div class="flex items-center gap-4">
+<button class="hidden md:flex bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold tracking-wide transition-all shadow-lg shadow-primary/20 items-center gap-2">
+<span>Book Consultation</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="md:hidden p-2 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat" data-alt="Close up of flawless glowing skin on a models face in soft lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmRkrI0xgCH--J7vI7qhtLaKAJNHDmbM294UkDzlUHcnno_bYxjzs2jJhyVFfn0a9hFLrah5Ctdf88QyufjrXYdncR3A6pA66pedQsIAEX6LawT2z1VR7NpDKr5kQTTBvMEfANCFHQeFCxE3DkxYuDbk55kcjpV-VqQB6s-DDiU_Qbyep3dBBwr_F_HHmgqrBNaYN_BgkpuVgL7u4kgo6aXlTbimE_QWsfw5VYmtjzP34mv30J-V7n-BOvbgJ_trTlt0eYnydL0HM');">
+<div class="absolute inset-0 bg-gradient-to-r from-background-light/90 via-background-light/40 to-transparent dark:from-background-dark/95 dark:via-background-dark/60 dark:to-background-dark/20"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-8 max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-champagne/30 dark:bg-slate-800 w-fit border border-champagne/50 dark:border-slate-700 backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-slate-700 dark:text-slate-300">Premier Aesthetic Clinic</span>
+</div>
+<h1 class="font-serif text-5xl md:text-7xl font-medium leading-[1.1] text-slate-900 dark:text-white">
+                    Redefining <br/>
+<span class="italic text-slate-600 dark:text-slate-400">Aesthetic</span> Perfection
+                </h1>
+<p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-light max-w-md">
+                    Experience bespoke skincare and cosmetic artistry in a sanctuary of serenity. Where medical expertise meets luxury wellness.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg text-base font-bold tracking-wide transition-all shadow-xl shadow-primary/25 flex items-center justify-center gap-2 group">
+<span>Book Your Journey</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="bg-white/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 px-8 py-4 rounded-lg text-base font-medium transition-all backdrop-blur-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">play_circle</span>
+<span>View Our Clinic</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Scroll indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden md:block">
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-600 text-3xl">keyboard_arrow_down</span>
+</div>
+</section>
+<!-- Brands/Trust -->
+<div class="border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-8">
+<div class="max-w-7xl mx-auto px-6">
+<p class="text-center text-xs font-semibold uppercase tracking-widest text-slate-400 mb-6">Featured In</p>
+<div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<span class="text-2xl font-serif font-bold text-slate-800 dark:text-slate-300">VOGUE</span>
+<span class="text-2xl font-serif font-bold text-slate-800 dark:text-slate-300">Harper's BAZAAR</span>
+<span class="text-2xl font-serif font-bold text-slate-800 dark:text-slate-300">ELLE</span>
+<span class="text-2xl font-serif font-bold text-slate-800 dark:text-slate-300">Vanity Fair</span>
+</div>
+</div>
+</div>
+<!-- Signature Treatments -->
+<section class="py-24 bg-background-light dark:bg-background-dark" id="treatments">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-serif text-4xl md:text-5xl text-slate-900 dark:text-white mb-4">Signature Treatments</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg font-light">Scientifically advanced procedures tailored to enhance your natural beauty, performed by world-class specialists.</p>
+</div>
+<a class="group flex items-center gap-2 text-primary font-bold hover:underline underline-offset-4" href="#">
+                    View Full Menu
+                    <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg aspect-[3/4] mb-6">
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"></div>
+<img alt="Woman receiving a gentle facial massage treatment in a spa setting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1YF9MaOUziRaTKQHZ6fZAfdkednYVgCenPQ_MPqD69ZdZb2QWE0BytlC-UaoykLniJZgfDofrAZe1wz0V1fbSWK97wtf2Zpd-i6kLw1dAmow9Zlhjkdf3yoY9VxnWLWE7S3ijOpfl4Ym0gAMUCtmbYBpeYg6iy6hh9WMThbn1Z1_qC9mPS7gmsrqwXWQWIy1uzt8kJQzg7zORyJYchyPkJ5ApPNFZHkbEa4MxMTHiCBYibYN4UuC1eFlCDou54jxJVjWy610PPJ0"/>
+<div class="absolute bottom-4 right-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur rounded-full p-3 z-20 shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl text-slate-900 dark:text-white group-hover:text-primary transition-colors">Facial Contouring</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Sculpt and define your natural features with precision artistry using premium dermal fillers.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative overflow-hidden rounded-lg aspect-[3/4] mb-6">
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"></div>
+<img alt="Close up of laser treatment device near skin with protective eyewear" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHK-5si5mIZ0FpWanNYJhbAQS3-D_hCVf5MHaxU_1fYN_bGVOlP0GLujmFcLGK5EEBnx-dfGv9NlSdahaPX5F1ndlQMsM-v0zWEgR0he_zg4-FnUkNPe_0eYudwIpC8bHXjq-7C8fBKhnkPldWRYA3zIxzz5RnuN6Y9nx2o6iIyxoqIjk7EIO11X5x4qaYry0UGDIF5_5wQ8rtyN5kav5knaeyWULJJRs_VS7NMHjp5k8Xk22wnaPTtOyWy1YNKGTty2Cjse2hymo"/>
+<div class="absolute bottom-4 right-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur rounded-full p-3 z-20 shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl text-slate-900 dark:text-white group-hover:text-primary transition-colors">Advanced Laser Therapy</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">State-of-the-art technology for flawless, radiant skin, targeting pigmentation and texture.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg aspect-[3/4] mb-6">
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"></div>
+<img alt="Top down view of skincare tools and organic creams on a marble surface" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvadQdMQ6l2LSQWF0VvnZCc7riwOt28DMzY7QGHB9htR71F7p4HehZHoOf9aUV6mJvfF7PfyEz6k7ZNvWgKEeanN8ZGXhnI1uYgqbg5_WHqHq1edh4qv-efqlyLSk7Gg3vmbtT_aHF8mXx5UBlpE8LuL8qNOqoWVHrgiTZQu3HqGk0Dd4Y1p2s-eSgBa8eJK3qiAb4TOppFuvy7CNDhercZ_dXeIOVyd8s0lXEoaFi5iWDd7fgvRQQvpTOwMMjoij4xVwTthsjajM"/>
+<div class="absolute bottom-4 right-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur rounded-full p-3 z-20 shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">arrow_outward</span>
+</div>
+</div>
+<div class="space-y-2">
+<h3 class="font-serif text-2xl text-slate-900 dark:text-white group-hover:text-primary transition-colors">Regenerative Microneedling</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Stimulate collagen production for youthful, revitalized texture and deep cellular renewal.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Elevated Experience Section -->
+<section class="py-24 bg-white dark:bg-slate-900 relative overflow-hidden" id="approach">
+<!-- Decorative Background Element -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-champagne/10 dark:bg-slate-800/30 -skew-x-12 transform translate-x-20"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="absolute -top-6 -left-6 w-24 h-24 bg-champagne/40 rounded-full blur-2xl"></div>
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>
+<img alt="Interior of a luxury modern clinic waiting area with white furniture and warm lighting" class="rounded-lg shadow-2xl relative z-10 w-full h-auto object-cover aspect-[4/3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAge5zW3eZPWleOOKMrWuw5T75cKgw5Cbk__VPWdp_BH9-obqLA9jyjFZzXEGpJHd8IdZFZfLyVLOxThYuv4yiNYYd20_IN19dwLQOncWL_EUNtPtJReMk6rgGeWtqzfv67FLK7vK-KpKYQ0_rIHL6L3wfJPsBTQcl9gyUt7Gr6miTbEWV8Pw2p9KNQNB6xWD_lRxCCylLJ93q7RnjtUM-rReieVAQobQEh9jkw6zlUVwjlaHIn4j22QjkrtimgNzqvfcjHS3DaPQo"/>
+<!-- Stats Card -->
+<div class="absolute -bottom-8 -right-4 bg-white dark:bg-slate-800 p-6 rounded-lg shadow-xl z-20 max-w-[200px] hidden md:block border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined">stars</span>
+<span class="text-xs font-bold uppercase tracking-wider">Top Rated</span>
+</div>
+<p class="font-serif text-3xl font-bold text-slate-900 dark:text-white mb-1">15+</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Years of clinical excellence and award-winning care.</p>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-8">
+<div class="space-y-4">
+<h2 class="font-serif text-4xl md:text-5xl text-slate-900 dark:text-white leading-tight">The Elevated Experience</h2>
+<div class="w-20 h-1 bg-primary"></div>
+</div>
+<p class="text-lg text-slate-600 dark:text-slate-300 font-light leading-relaxed">
+                        We believe beauty is a personal journey. Unlike standard clinics, our bespoke approach ensures every treatment is tailored to your unique physiology, combining medical expertise with a luxury experience.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-champagne/30 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">person_check</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-slate-900 dark:text-white font-serif mb-1">Bespoke Plans</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Customized treatment maps designed specifically for your skin goals and timeline.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-champagne/30 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-slate-900 dark:text-white font-serif mb-1">Board Certified</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Treatments administered only by top dermatologists and certified aesthetic practitioners.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-champagne/30 dark:bg-slate-800 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">meeting_room</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-slate-900 dark:text-white font-serif mb-1">Private Suites</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Relax and recover in our exclusive, sound-proofed private recovery suites.</p>
+</div>
+</div>
+</div>
+<button class="mt-4 text-primary font-bold text-sm tracking-wide uppercase border-b-2 border-primary pb-1 hover:text-primary/80 transition-colors">
+                        Learn More About Us
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial / Quote -->
+<section class="py-24 bg-champagne/10 dark:bg-background-dark border-y border-champagne/20 dark:border-slate-800">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-6 opacity-50">format_quote</span>
+<h3 class="font-serif text-3xl md:text-4xl text-slate-900 dark:text-white italic leading-normal mb-8">
+                "Lumière isn't just a clinic; it's a transformative experience. My skin has never looked more radiant, and the attention to detail is simply unmatched."
+            </h3>
+<div class="flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-slate-300 overflow-hidden">
+<img alt="Portrait of a smiling woman with clear skin" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnZC1Emib9zkh5HQZol9YNsBPFKff2jn40JYRWpZHpo3RhqBdeOjxvOu5cDvt9vySBzSEsaI-LuXA0HdxCUozCinEjuP6_iI1VLfnXG6lW4uQzxxEPAoKpgiVpagVbJsiVKu-rk_J46F4OKCGYwWJx5QT1bLsXSvX-B7X9_5Tg_Jwx9e9Dd6UQVP7ug5XWzvuM0R_Hxtvz9BTVzbBH1tRLYOJUEx5FSNjj4kFxt4e9D64n5PP-O6xxmcc0yn2qi-HtSKCXx5jmNwM"/>
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-white text-sm">Isabella M.</p>
+<p class="text-slate-500 text-xs uppercase tracking-wider">Loyal Client</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="relative py-32 bg-slate-900 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-30" data-alt="Abstract soft focus of light reflecting on water or glass, creating a serene blue texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCowwVK0aUUb2BM4MIqRsJrl7vLk5_MHM8kdyIMbay4up9K_MrmdTmo7WFzlrQ2TVToY0F3ntktXPdmXx6kGUE1smLwytkKsBkCN5zhENnV6xH92FtU8opPQsrmnJBXvrbrHFJEeMjM21hzwvpsfCOzazOs6pIlAcM6dDLj8n2IodU2tXql_aGUvis-jw7ok2tqQhsEIk_26RWdoAexDtWbsVK0qEblOnzD8ZY4C4XD0CLq-SCQFAlr8ZKnuISs1xyGi5QNUcv01ZI');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/80 to-slate-900/40"></div>
+<div class="relative z-10 max-w-3xl mx-auto px-6 text-center text-white">
+<h2 class="font-serif text-4xl md:text-6xl mb-6">Begin Your Transformation</h2>
+<p class="text-slate-300 text-lg mb-10 font-light max-w-xl mx-auto">
+                Schedule your private consultation today and let our specialists design a treatment plan just for you.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-4 rounded-lg text-base font-bold tracking-wide transition-all shadow-lg shadow-primary/30">
+                    Book Consultation
+                </button>
+<button class="bg-transparent border border-white/30 hover:bg-white/10 text-white px-10 py-4 rounded-lg text-base font-medium transition-all backdrop-blur-sm">
+                    Contact Concierge
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark pt-20 pb-10 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">spa</span>
+<span class="font-serif text-xl font-bold text-slate-900 dark:text-white">LUMIÈRE</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                        Redefining aesthetic medicine with a blend of science, art, and luxury.
+                    </p>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><i class="material-symbols-outlined">podcasts</i></a> <!-- Placeholder for social icon -->
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><i class="material-symbols-outlined">photo_camera</i></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><i class="material-symbols-outlined">alternate_email</i></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-6">Treatments</h4>
+<ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Facials &amp; Peels</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Injectables</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Laser Treatments</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Body Contouring</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Men's Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-6">Company</h4>
+<ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Specialists</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Journal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-6">Visit Us</h4>
+<div class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+<p>123 Luxury Avenue,<br/>Beverly Hills, CA 90210</p>
+<p>
+<span class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Hours</span>
+                            Mon-Fri: 9am - 7pm<br/>
+                            Sat: 10am - 4pm
+                        </p>
+<p>
+<span class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Contact</span>
+                             +1 (555) 123-4567<br/>
+                             concierge@lumiereclinic.com
+                        </p>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+<p>© 2023 Lumière Clinic. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-slate-600 dark:hover:text-slate-300" href="#">Privacy Policy</a>
+<a class="hover:text-slate-600 dark:hover:text-slate-300" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
